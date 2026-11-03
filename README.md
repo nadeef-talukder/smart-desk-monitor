@@ -1,6 +1,7 @@
 # Smart Desk Environment Monitor
 
-![Working setup](working_setup.jpeg)(working_tempsensor.jpeg)
+![Working setup](working_setup.jpeg)
+![Working setup](working_tempsensor.jpeg)
 
 An Arduino Uno project that monitors the environment around a desk: temperature, humidity and light. It shows the readings on an LCD, raises a warning when it gets too hot and streams data to a laptop where Python logs and plots it.
 
