@@ -2,7 +2,9 @@
 
 An Arduino Uno–based embedded system that measures temperature, humidity and ambient light, displays live readings on an LCD1602, triggers an over-temperature alarm and streams sensor data to a PC for logging and analysis.
 
-![Completed hardware setup](working_setup.jpeg)
+<p align="center">
+  <img src="working_setup.jpeg" width="550" alt="Completed hardware setup">
+</p>
 
 ## Features
 
@@ -135,7 +137,9 @@ smart-desk-monitor/
 
 ## Hardware Implementation
 
-![Completed hardware setup — temperature sensor detail](working_tempsensor.jpeg)
+<p align="center">
+  <img src="working_tempsensor.jpeg" width="400" alt="Completed hardware setup — temperature sensor detail">
+</p>
 
 ## Limitations and future work
 
