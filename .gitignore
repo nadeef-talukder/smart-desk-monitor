@@ -1,0 +1,32 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python caches and test outputs
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Locally generated logs and plots
+/data/
+/python/data/
+/python/plot.png
+*.log
+
+# Arduino build output
+build/
+*.elf
+*.hex
+*.map
+
+# Environment variables
+.env
+.env.*
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

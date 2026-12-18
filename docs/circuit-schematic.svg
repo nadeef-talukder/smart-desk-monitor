@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+<title id="title">Smart Desk Environment Monitor circuit schematic</title>
+<desc id="desc">Net-labeled schematic showing Arduino Uno, DHT11 module, LCD1602, photoresistor divider, contrast potentiometer, warning LED, active buzzer, and push button.</desc>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#172c37;font-size:16px}.title{font-size:31px;font-weight:700}.sub{font-size:15px;fill:#516575}.section{font-size:19px;font-weight:700;fill:#183e50}.label{font-size:16px}.small{font-size:13px;fill:#516575}.net{font-size:15px;font-weight:700;fill:#17694d;font-family:monospace}.pin{font-size:15px;font-family:monospace}.wire{stroke:#17694d;stroke-width:2.2;fill:none;stroke-linecap:round;stroke-linejoin:round}.symbol{stroke:#203f4c;stroke-width:2.2;fill:none;stroke-linecap:round;stroke-linejoin:round}.component{fill:#f4f8fa;stroke:#203f4c;stroke-width:2;rx:4}.rule{stroke:#c2cfd4;stroke-width:1.2;fill:none}
+</style>
+<rect width="1400" height="900" fill="white"/><rect x="15" y="15" width="1370" height="870" rx="10" fill="none" stroke="#bacbd3" stroke-width="1.5"/>
+<text x="42" y="56" class="title" text-anchor="start">SMART DESK ENVIRONMENT MONITOR</text>
+<text x="42" y="83" class="sub" text-anchor="start">Circuit schematic  •  Arduino Uno / 5 V logic  •  Equal green net labels denote connected wires</text>
+<path d="M40 102 L1360 102" class="rule"/>
+<text x="40" y="132" class="section" text-anchor="start">U1  Microcontroller</text>
+<text x="433" y="132" class="section" text-anchor="start">U2  Temperature / humidity</text>
+<text x="900" y="132" class="section" text-anchor="start">U3  LCD1602 — 4-bit mode</text>
+<rect x="65" y="153" width="190" height="448" class="component"/>
+<text x="160" y="180" class="label" text-anchor="middle">Arduino UNO R3</text>
+<text x="242" y="210" class="pin" text-anchor="end">D2</text>
+<path d="M255 205 L310 205" class="wire"/>
+<text x="320" y="209" class="net" text-anchor="start">D2</text>
+<text x="242" y="240" class="pin" text-anchor="end">D3</text>
+<path d="M255 235 L310 235" class="wire"/>
+<text x="320" y="239" class="net" text-anchor="start">D3</text>
+<text x="242" y="270" class="pin" text-anchor="end">D4</text>
+<path d="M255 265 L310 265" class="wire"/>
+<text x="320" y="269" class="net" text-anchor="start">D4</text>
+<text x="242" y="300" class="pin" text-anchor="end">D5</text>
+<path d="M255 295 L310 295" class="wire"/>
+<text x="320" y="299" class="net" text-anchor="start">D5</text>
+<text x="242" y="330" class="pin" text-anchor="end">D7</text>
+<path d="M255 325 L310 325" class="wire"/>
+<text x="320" y="329" class="net" text-anchor="start">D7</text>
+<text x="242" y="360" class="pin" text-anchor="end">D8</text>
+<path d="M255 355 L310 355" class="wire"/>
+<text x="320" y="359" class="net" text-anchor="start">D8</text>
+<text x="242" y="390" class="pin" text-anchor="end">D9</text>
+<path d="M255 385 L310 385" class="wire"/>
+<text x="320" y="389" class="net" text-anchor="start">D9</text>
+<text x="242" y="420" class="pin" text-anchor="end">D10</text>
+<path d="M255 415 L310 415" class="wire"/>
+<text x="320" y="419" class="net" text-anchor="start">D10</text>
+<text x="242" y="450" class="pin" text-anchor="end">D11</text>
+<path d="M255 445 L310 445" class="wire"/>
+<text x="320" y="449" class="net" text-anchor="start">D11</text>
+<text x="242" y="480" class="pin" text-anchor="end">D12</text>
+<path d="M255 475 L310 475" class="wire"/>
+<text x="320" y="479" class="net" text-anchor="start">D12</text>
+<text x="242" y="510" class="pin" text-anchor="end">A0</text>
+<path d="M255 505 L310 505" class="wire"/>
+<text x="320" y="509" class="net" text-anchor="start">A0</text>
+<text x="242" y="540" class="pin" text-anchor="end">5V</text>
+<path d="M255 535 L310 535" class="wire"/>
+<text x="320" y="539" class="net" text-anchor="start">+5V</text>
+<text x="242" y="570" class="pin" text-anchor="end">GND</text>
+<path d="M255 565 L310 565" class="wire"/>
+<text x="320" y="569" class="net" text-anchor="start">GND</text>
+<text x="160" y="584" class="small" text-anchor="middle">USB → host PC</text>
+<rect x="580" y="157" width="230" height="128" class="component"/>
+<text x="695" y="179" class="label" text-anchor="middle">DHT11 module</text>
+<path d="M520 200 L580 200" class="wire"/>
+<text x="510" y="204" class="net" text-anchor="end">+5V</text>
+<text x="590" y="205" class="pin" text-anchor="start">VCC</text>
+<path d="M520 234 L580 234" class="wire"/>
+<text x="510" y="238" class="net" text-anchor="end">D2</text>
+<text x="590" y="239" class="pin" text-anchor="start">DATA</text>
+<path d="M520 268 L580 268" class="wire"/>
+<text x="510" y="272" class="net" text-anchor="end">GND</text>
+<text x="590" y="273" class="pin" text-anchor="start">GND</text>
+<text x="695" y="305" class="small" text-anchor="middle">Module pull-up assumed per original README</text>
+<text x="433" y="339" class="section" text-anchor="start">LDR1  Light sensor divider</text>
+<text x="650" y="363" class="net" text-anchor="middle">+5V</text>
+<path d="M650 375 L650 390" class="wire"/>
+<path d="M650 390 l-8 5 16 7 -16 7 16 7 -16 7 16 7 -16 7 8 8" class="wire"/>
+<path d="M637 380 l10 10 m-3 -9 l3 9 -9 -3 M617 403 l12 12 m-2 -10 l2 10 -10 -2" class="symbol"/>
+<text x="675" y="420" class="label" text-anchor="start">LDR1  Photoresistor</text>
+<path d="M650 445 L650 461" class="wire"/>
+<circle cx="650" cy="461" r="4" fill="#17694d"/>
+<path d="M650 461 L735 461" class="wire"/>
+<text x="745" y="465" class="net" text-anchor="start">A0</text>
+<path d="M650 461 L650 480" class="wire"/>
+<path d="M650 480 l-8 5 16 7 -16 7 16 7 -16 7 16 7 -16 7 8 8" class="wire"/>
+<text x="675" y="513" class="label" text-anchor="start">R1  10 kΩ</text>
+<path d="M650 535 L650 550" class="wire"/>
+<text x="650" y="572" class="net" text-anchor="middle">GND</text>
+<text x="433" y="592" class="small" text-anchor="start">LDR high-side orientation inferred from BRIGHT threshold.</text>
+<rect x="1130" y="154" width="210" height="428" class="component"/>
+<text x="1235" y="175" class="label" text-anchor="middle">LCD1602</text>
+<text x="1141" y="203" class="pin" text-anchor="start">1 VSS</text>
+<path d="M1020 198 L1130 198" class="wire"/>
+<text x="1010" y="202" class="net" text-anchor="end">GND</text>
+<text x="1141" y="227" class="pin" text-anchor="start">2 VDD</text>
+<path d="M1020 222 L1130 222" class="wire"/>
+<text x="1010" y="226" class="net" text-anchor="end">+5V</text>
+<text x="1141" y="251" class="pin" text-anchor="start">3 V0</text>
+<path d="M1020 246 L1130 246" class="wire"/>
+<text x="1010" y="250" class="net" text-anchor="end">CONTRAST</text>
+<text x="1141" y="275" class="pin" text-anchor="start">4 RS</text>
+<path d="M1020 270 L1130 270" class="wire"/>
+<text x="1010" y="274" class="net" text-anchor="end">D7</text>
+<text x="1141" y="299" class="pin" text-anchor="start">5 RW</text>
+<path d="M1020 294 L1130 294" class="wire"/>
+<text x="1010" y="298" class="net" text-anchor="end">GND</text>
+<text x="1141" y="323" class="pin" text-anchor="start">6 E</text>
+<path d="M1020 318 L1130 318" class="wire"/>
+<text x="1010" y="322" class="net" text-anchor="end">D8</text>
+<text x="1141" y="347" class="pin" text-anchor="start">7 DB0</text>
+<path d="M1108 342 L1130 342" class="wire"/>
+<path d="M1103 337 l10 10 m0 -10 l-10 10" class="symbol"/>
+<text x="1141" y="371" class="pin" text-anchor="start">8 DB1</text>
+<path d="M1108 366 L1130 366" class="wire"/>
+<path d="M1103 361 l10 10 m0 -10 l-10 10" class="symbol"/>
+<text x="1141" y="395" class="pin" text-anchor="start">9 DB2</text>
+<path d="M1108 390 L1130 390" class="wire"/>
+<path d="M1103 385 l10 10 m0 -10 l-10 10" class="symbol"/>
+<text x="1141" y="419" class="pin" text-anchor="start">10 DB3</text>
+<path d="M1108 414 L1130 414" class="wire"/>
+<path d="M1103 409 l10 10 m0 -10 l-10 10" class="symbol"/>
+<text x="1141" y="443" class="pin" text-anchor="start">11 DB4</text>
+<path d="M1020 438 L1130 438" class="wire"/>
+<text x="1010" y="442" class="net" text-anchor="end">D9</text>
+<text x="1141" y="467" class="pin" text-anchor="start">12 DB5</text>
+<path d="M1020 462 L1130 462" class="wire"/>
+<text x="1010" y="466" class="net" text-anchor="end">D10</text>
+<text x="1141" y="491" class="pin" text-anchor="start">13 DB6</text>
+<path d="M1020 486 L1130 486" class="wire"/>
+<text x="1010" y="490" class="net" text-anchor="end">D11</text>
+<text x="1141" y="515" class="pin" text-anchor="start">14 DB7</text>
+<path d="M1020 510 L1130 510" class="wire"/>
+<text x="1010" y="514" class="net" text-anchor="end">D12</text>
+<text x="1141" y="539" class="pin" text-anchor="start">15 A</text>
+<path d="M1015 534 L1032 534" class="wire"/>
+<path d="M1032 534 l5 -8 7 16 7 -16 7 16 7 -16 7 16 7 -16 8 8" class="wire"/>
+<path d="M1087 534 L1130 534" class="wire"/>
+<text x="1005" y="538" class="net" text-anchor="end">+5V</text>
+<text x="1059" y="525" class="small" text-anchor="middle">R3 220 Ω</text>
+<text x="1141" y="563" class="pin" text-anchor="start">16 K</text>
+<path d="M1020 558 L1130 558" class="wire"/>
+<text x="1010" y="562" class="net" text-anchor="end">GND</text>
+<text x="1217" y="605" class="small" text-anchor="middle">× = unconnected pin</text>
+<path d="M40 625 L1360 625" class="rule"/>
+<text x="40" y="654" class="section" text-anchor="start">D1  Warning LED</text>
+<text x="45" y="721" class="net" text-anchor="start">D3</text>
+<path d="M82 717 L102 717" class="wire"/>
+<path d="M102 717 l5 -8 7 16 7 -16 7 16 7 -16 7 16 7 -16 8 8" class="wire"/>
+<text x="129" y="698" class="small" text-anchor="middle">R2 220 Ω</text>
+<path d="M157 717 L185 717" class="wire"/>
+<path d="M185 704 L185 730 L209 717 Z M210 703 V731" class="symbol"/>
+<path d="M190 702 l14 -16 m-2 7 2 -7 -7 2 M207 702 l14 -16 m-2 7 2 -7 -7 2" class="symbol"/>
+<path d="M210 717 L266 717" class="wire"/>
+<text x="275" y="721" class="net" text-anchor="start">GND</text>
+<text x="42" y="760" class="small" text-anchor="start">Anode toward D3; cathode to GND.</text>
+<text x="375" y="654" class="section" text-anchor="start">BZ1  Active buzzer</text>
+<text x="380" y="721" class="net" text-anchor="start">D4</text>
+<path d="M415 717 L454 717" class="wire"/>
+<circle cx="477" cy="717" r="23" class="component"/>
+<text x="465" y="711" class="label" text-anchor="middle">+</text>
+<text x="490" y="730" class="label" text-anchor="middle">−</text>
+<path d="M500 717 L550 717" class="wire"/>
+<text x="560" y="721" class="net" text-anchor="start">GND</text>
+<text x="375" y="760" class="small" text-anchor="start">Direct connection as documented.</text>
+<text x="650" y="654" class="section" text-anchor="start">SW1  Screen select</text>
+<text x="655" y="721" class="net" text-anchor="start">D5</text>
+<path d="M690 717 L740 717" class="wire"/>
+<circle cx="740" cy="717" r="4" fill="#17694d"/>
+<circle cx="795" cy="717" r="4" fill="#17694d"/>
+<path d="M740 717 L786 697" class="symbol"/>
+<path d="M760 682 h15 m-7 0 v12" class="symbol"/>
+<path d="M795 717 L840 717" class="wire"/>
+<text x="850" y="721" class="net" text-anchor="start">GND</text>
+<text x="650" y="760" class="small" text-anchor="start">Normally open; internal pull-up enabled.</text>
+<text x="1005" y="654" class="section" text-anchor="start">RV1  LCD contrast</text>
+<text x="1100" y="679" class="net" text-anchor="middle">+5V</text>
+<path d="M1100 689 L1100 695" class="wire"/>
+<path d="M1100 695 l-8 5 16 7 -16 7 16 7 -16 7 16 7 -16 7 8 8" class="wire"/>
+<path d="M1100 750 L1100 765" class="wire"/>
+<text x="1100" y="786" class="net" text-anchor="middle">GND</text>
+<path d="M1165 723 H1112 m8 -6 -8 6 8 6" class="symbol"/>
+<path d="M1165 723 L1195 723" class="wire"/>
+<text x="1200" y="727" class="net" text-anchor="start">CONTRAST</text>
+<text x="1120" y="749" class="small" text-anchor="start">10 kΩ</text>
+<path d="M40 805 L1360 805" class="rule"/>
+<text x="42" y="832" class="small" text-anchor="start">Reconstructed from firmware v5 and repository wiring notes; not physically verified. DHT11 connector pin order varies by module.</text>
+<text x="42" y="853" class="small" text-anchor="start">All grounds share GND. Confirm buzzer current rating / wiring and LDR orientation against the built hardware before using this as a wiring reference.</text>
+<text x="1355" y="853" class="small" text-anchor="end">REV 1.0  |  1 / 1</text>
+</svg>
