@@ -48,7 +48,6 @@ flowchart LR
 
 [View full-size schematic](docs/circuit-schematic.svg)
 
-The schematic is reconstructed from the firmware and original wiring notes, not a physically verified as-built drawing. The LDR high-side orientation is inferred from the firmware's increasing-light threshold. DHT11 pin order and buzzer current rating/wiring must be checked against the actual modules before using this as a wiring reference.
 
 ### Pin map
 
